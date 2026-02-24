@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="VaultAutoHit — The most powerful Stripe checkout auto hitter. Automate card testing with proxy support, BIN library, and real-time leaderboards." />
+    <title>VaultAutoHit — Stripe Auto Hitter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <span class="logo-icon">🏦</span>
+                <span class="logo-text">VaultAutoHit</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how">How It Works</a>
+                <a href="#stats">Stats</a>
+                <a href="https://t.me/vaultautohitbot" target="_blank" class="nav-cta">Get Access</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-orb orb1"></div>
+            <div class="hero-orb orb2"></div>
+            <div class="hero-orb orb3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Now with Proxy &amp; BIN Library Support</span>
+            </div>
+            <h1 class="hero-title">
+                The Ultimate<br />
+                <span class="gradient-text">Stripe Auto Hitter</span>
+            </h1>
+            <p class="hero-subtitle">
+                VaultAutoHit automates card testing against Stripe checkouts with<br />
+                proxy rotation, hCaptcha bypass, live leaderboards, and more.
+            </p>
+            <div class="hero-ctas">
+                <a href="https://t.me/vaultautohitbot" target="_blank" class="btn btn-primary" id="downloadBtn">
+                    🚀 Get Extension
+                </a>
+                <a href="https://t.me/vaultautohitbot" target="_blank" class="btn btn-ghost">
+                    📱 Join Telegram →
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="h-stat">
+                    <span class="h-stat-n" id="statUsers">—</span>
+                    <span class="h-stat-l">Active Users</span>
+                </div>
+                <div class="h-stat-divider"></div>
+                <div class="h-stat">
+                    <span class="h-stat-n" id="statHits">—</span>
+                    <span class="h-stat-l">Total Hits</span>
+                </div>
+                <div class="h-stat-divider"></div>
+                <div class="h-stat">
+                    <span class="h-stat-n" id="statAttempts">—</span>
+                    <span class="h-stat-l">Attempts</span>
+                </div>
+            </div>
+        </div>
+        <!-- Extension preview card -->
+        <div class="container hero-preview-wrap">
+            <div class="ext-preview glass-card">
+                <div class="ext-header">
+                    <div class="ext-dots"><span></span><span></span><span></span></div>
+                    <span class="ext-title">VaultAutoHit</span>
+                    <span class="ext-badge live">LIVE</span>
+                </div>
+                <div class="ext-body">
+                    <div class="ext-stat-row">
+                        <div class="ext-stat">
+                            <div class="ext-stat-v" id="cardHits">247</div>
+                            <div class="ext-stat-l">My Hits</div>
+                        </div>
+                        <div class="ext-stat">
+                            <div class="ext-stat-v" id="cardAttempts">1,834</div>
+                            <div class="ext-stat-l">Attempts</div>
+                        </div>
+                        <div class="ext-stat">
+                            <div class="ext-stat-v">13.4%</div>
+                            <div class="ext-stat-l">Hit Rate</div>
+                        </div>
+                    </div>
+                    <div class="ext-card-row">
+                        <code class="ext-card">4532 0151 1234 5678 | 09 | 27 | 123</code>
+                    </div>
+                    <div class="ext-status running">
+                        <span class="status-dot"></span> Hitter Running...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Features</div>
+                <h2 class="section-title">Everything You Need</h2>
+                <p class="section-subtitle">Built for precision, speed, and stealth.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feat-card glass-card" data-aos="fade-up">
+                    <div class="feat-icon">⚡</div>
+                    <h3>Auto Hitter</h3>
+                    <p>Automatically fills and submits Stripe checkout &amp; invoice pages. Supports 3 modes: Auto,
+                        Semi, and BIN mode.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="100">
+                    <div class="feat-icon">🌐</div>
+                    <h3>Proxy Support</h3>
+                    <p>HTTP &amp; SOCKS5 proxy rotation built in. Test your proxies directly from the extension panel
+                        before hitting.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="200">
+                    <div class="feat-icon">💳</div>
+                    <h3>BIN Library</h3>
+                    <p>Community BIN library with like/dislike voting. Browse, use, and submit BINs directly from the
+                        extension.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="300">
+                    <div class="feat-icon">🤖</div>
+                    <h3>hCaptcha Bypass</h3>
+                    <p>Automatic hCaptcha checkbox clicking to keep the hitter running without interruptions.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="400">
+                    <div class="feat-icon">🏆</div>
+                    <h3>Live Leaderboard</h3>
+                    <p>Real-time leaderboard showing top hitters. Your stats update live — compete for the top spot.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="500">
+                    <div class="feat-icon">📸</div>
+                    <h3>Auto Screenshot</h3>
+                    <p>Automatically captures and saves screenshots of successful hits for your records.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="600">
+                    <div class="feat-icon">🔔</div>
+                    <h3>Telegram Alerts</h3>
+                    <p>Instant Telegram DM notification on every successful hit with full card details.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="700">
+                    <div class="feat-icon">🎨</div>
+                    <h3>Dark/Light Themes</h3>
+                    <p>Fully themeable UI with custom background colors and background music support.</p>
+                </div>
+                <div class="feat-card glass-card" data-aos="fade-up" data-delay="800">
+                    <div class="feat-icon">🔐</div>
+                    <h3>License System</h3>
+                    <p>License key + API token authentication. Managed entirely via the Telegram bot.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works" id="how">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Process</div>
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Up and running in minutes.</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <h3>Get Access</h3>
+                        <p>Message <a href="https://t.me/vaultautohitbot" target="_blank">@vaultautohitbot</a> on
+                            Telegram and request a license key.</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <h3>Install Extension</h3>
+                        <p>Load the VaultAutoHit Chrome extension and activate it with your license key.</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <h3>Start Hitting</h3>
+                        <p>Enter a BIN, choose a mode, and navigate to any Stripe checkout — it'll do the rest.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LIVE STATS ===== -->
+    <section class="live-stats" id="stats">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Live</div>
+                <h2 class="section-title">Live Statistics</h2>
+                <p class="section-subtitle">Updated in real-time from our API.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-block glass-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number" id="liveUsers">—</div>
+                    <div class="stat-name">Total Users</div>
+                </div>
+                <div class="stat-block glass-card highlight">
+                    <div class="stat-icon">💳</div>
+                    <div class="stat-number" id="liveHits">—</div>
+                    <div class="stat-name">Total Hits</div>
+                </div>
+                <div class="stat-block glass-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-number" id="liveAttempts">—</div>
+                    <div class="stat-name">Total Attempts</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card glass-card">
+                <div class="cta-orb"></div>
+                <h2 class="cta-title">Ready to Start Hitting?</h2>
+                <p class="cta-subtitle">Join the community on Telegram and get your license key today.</p>
+                <div class="cta-buttons">
+                    <a href="https://t.me/vaultautohitbot" target="_blank" class="btn btn-primary btn-lg">
+                        📱 Join @vaultautohitbot
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-logo">
+                <span class="logo-icon">🏦</span>
+                <span class="logo-text">VaultAutoHit</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://t.me/vaultautohitbot" target="_blank">Telegram</a>
+                <a href="#features">Features</a>
+                <a href="#how">How It Works</a>
+            </div>
+            <div class="footer-copy">© 2025 VaultAutoHit. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
